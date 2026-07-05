@@ -1,0 +1,19 @@
+---
+name: fluid-typography-scaling
+description: Implement typographic sizes that scale proportionally with viewport dimensions.
+category: Typography
+---
+
+# Fluid Typography Scaling
+
+This skill enables the agent to apply professional guidelines and structural constraints for Fluid Typography Scaling.
+
+## Trigger Guidelines
+- Trigger when asked to design, review, layout, or audit parameters relating to Fluid Typography Scaling.
+- Base layout decisions on the rules inside the `references/` directory.
+
+## Execution Steps
+- **Review requirements:** Check layout size, columns, and theme details.
+- **Find metrics:** Look at spacing parameters in the `templates/` folder.
+- **Assemble UI:** Position elements, configure text line-heights, and apply variables.
+- **Audit compliance:** Test readability, responsiveness, and contrast ratios.
